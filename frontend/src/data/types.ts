@@ -14,6 +14,8 @@ export type ModuleMeta = {
   entity: string
   desc: string
   fields: string[]
+  /** 登记表单中不强制必填的字段；缺省时沿用全部字段必填。 */
+  optionalFields?: string[]
   statuses: string[]
   actions: string[]
   actionTargets: Record<string, string>

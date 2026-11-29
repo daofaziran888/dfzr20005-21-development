@@ -29,3 +29,5 @@ class EntryPayload(BaseModel):
 class ActionPayload(BaseModel):
     action: str
     remark: str | None = None
+    # 复排等动作可携带覆盖值（如新班次的转运日期、运输车辆），普通动作不传。
+    values: dict[str, Any] | None = None
